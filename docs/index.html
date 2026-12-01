@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tandem: two linked arm levers for stroke rehab at home</title>
+<meta name="description" content="Tandem is two linked tabletop robots that turn a stroke survivor's arm exercises into a game played with family, in the room or from afar.">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://sankpal-shreyas.github.io/tandem/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sankpal-shreyas.github.io/tandem/">
+<meta property="og:title" content="Tandem">
+<meta property="og:description" content="Tandem is two linked tabletop robots that turn a stroke survivor's arm exercises into a game played with family, in the room or from afar.">
+<meta property="og:image" content="https://sankpal-shreyas.github.io/tandem/assets/og/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sankpal-shreyas.github.io/tandem/assets/og/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+<script src="js/spring.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top"><svg class="brand-mark" aria-hidden="true" focusable="false"><use href="#mark"/></svg>Tandem</a>
+    <nav class="nav" aria-label="Main">
+      <ul role="list">
+        <li><a href="#need">The need</a></li>
+        <li><a href="#use">How it's used</a></li>
+        <li><a href="#device">The device</a></li>
+        <li><a href="#cost">Who pays</a></li>
+        <li><a href="#progress">Progress</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="read-progress" aria-hidden="true"></div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="hero" id="top" aria-labelledby="top-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <p class="hero-label hero-in">Stanford Center on Longevity Design Challenge 2026-27<br>Mobility and Physical Safety</p>
+        <h1 class="hero-title hero-in" id="top-title">Tandem</h1>
+        <div class="hero-text">
+          <p class="lead hero-in">Two linked arm levers, so a stroke survivor can practice at home with someone they love.</p>
+          <p class="status hero-in"><a href="#progress"><span class="status-dot" aria-hidden="true"></span>Where it stands: CAD done, bench prototype next.<svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"/></svg></a></p>
+          <p class="hero-file hero-in"><a class="file-link" href="assets/files/Tandem_storyboard.pdf"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-doc"/></svg>Storyboard, 10 slides (PDF, 3.7 MB)</a></p>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <a class="zoom frame stage" href="assets/img/cover_render-2400.webp"><img src="assets/img/cover_render-1600.webp" srcset="assets/img/cover_render-800.webp 800w, assets/img/cover_render-1600.webp 1600w, assets/img/cover_render-2400.webp 2400w" sizes="(min-width: 1296px) 1140px, calc(100vw - 4.5rem)" width="1600" height="613" fetchpriority="high" alt="Concept render: two small Tandem units clamped to opposite ends of a dining table, joined by one cable, with a chair at each end. Handwritten notes read: one for her, one for whoever's home."></a>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section is-soft" id="need" aria-labelledby="need-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal="head">
+        <p class="label">the moment of need</p>
+        <h2 id="need-title">Four months after her stroke, Sunita's right arm still can't hold a steel glass.</h2>
+      </div>
+      <div class="split">
+        <figure data-reveal="frame">
+          <a class="zoom frame" href="assets/img/scene_need-2400.webp"><img src="assets/img/scene_need-1600.webp" srcset="assets/img/scene_need-800.webp 800w, assets/img/scene_need-1600.webp 1600w, assets/img/scene_need-2400.webp 2400w" sizes="(min-width: 1296px) 620px, (min-width: 900px) 50vw, calc(100vw - 4.5rem)" width="1600" height="1043" loading="lazy" decoding="async" alt="Sketch of Sunita at 11:40 am in Dadar, sitting in an armchair. Her exercise sheet is tucked under the medicine box on the side table, and the TV is waiting for the 1 pm serial."></a>
+        </figure>
+        <div class="split-text" data-reveal="stagger">
+          <p>Sunita, 63, is a retired teacher in Dadar, Mumbai. She lives with her younger son Nikhil, his wife Priya and their son Aarav. Her elder son Rohan works in New York.</p>
+          <p>The physio comes once a week. The sheet from the hospital says to exercise every day.</p>
+          <p>Most days it waits under the medicine box until the 1 pm serial starts.</p>
+          <p class="note">Sunita and her family are a persona, a made-up family I use to tell the story.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal="head">
+        <p class="label">why home practice matters</p>
+        <h2 id="why-title">Recovery takes hundreds of repetitions. Most people get a few dozen.</h2>
+      </div>
+      <div class="split">
+        <figure data-reveal="wipe">
+          <a class="zoom frame" href="assets/img/rep_chart-1600.webp"><img src="assets/img/rep_chart-1600.webp" srcset="assets/img/rep_chart-800.webp 800w, assets/img/rep_chart-1600.webp 1600w" sizes="(min-width: 1296px) 620px, (min-width: 900px) 50vw, calc(100vw - 4.5rem)" width="1600" height="1088" loading="lazy" decoding="async" alt="Hand-drawn bar chart of arm movements per session: 32 in a typical rehab session (Lang 2009) and 322 shown possible in one hour (Birkenmeier 2010). A dashed line marks the Tandem target: 150+ in 15 minutes of play."></a>
+        </figure>
+        <div class="split-text" data-reveal="stagger">
+          <p>A typical rehab session includes about 32 arm movements (<a href="#src-lang2009">Lang and colleagues, 2009</a>).</p>
+          <p>People with chronic stroke have managed over 300 in an hour when the practice was set up for them (<a href="#src-birkenmeier2010">Birkenmeier and colleagues, 2010</a>).</p>
+          <p>More practice is not a cure on its own. A later trial in people at least six months after stroke found no clear link between the number of repetitions and recovery (<a href="#src-lang2016">Lang and colleagues, 2016</a>). Practice is still needed, though, and home is where most of the hours are.</p>
+          <p class="note">About 12 million strokes happen every year, and 87% of stroke deaths are in low-income and lower-middle-income countries like India (<a href="#src-wso2025">World Stroke Organization, 2025</a>). The 150+ line on the chart is my target, not a result.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section is-soft" id="use" aria-labelledby="use-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal="head">
+        <p class="label">how it's used</p>
+        <h2 id="use-title">Three ways it gets used</h2>
+      </div>
+      <nav class="use-nav" aria-label="The three uses">
+        <ul role="list" data-reveal="stagger">
+          <li><a href="#use-home"><span class="use-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-home"/></svg></span><span class="use-name">use 1: at home, together</span></a></li>
+          <li><a href="#use-remote"><span class="use-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-train"/></svg></span><span class="use-name">use 2: from New York</span></a></li>
+          <li><a href="#use-physio"><span class="use-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-key"/></svg></span><span class="use-name">use 3: with her physio</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="use-block" id="use-home">
+        <div class="use-head" data-reveal="head">
+          <p class="label">use 1: at home, together</p>
+          <h3>After school, Aarav and Aaji fly a kite together.</h3>
+        </div>
+        <div class="split is-flipped">
+          <figure data-reveal="frame">
+            <a class="zoom frame" href="assets/img/scene_a-2400.webp"><img src="assets/img/scene_a-1600.webp" srcset="assets/img/scene_a-800.webp 800w, assets/img/scene_a-1600.webp 1600w, assets/img/scene_a-2400.webp 2400w" sizes="(min-width: 1296px) 620px, (min-width: 900px) 50vw, calc(100vw - 4.5rem)" width="1600" height="1067" loading="lazy" decoding="async" alt="Sketch at 4:30 pm, after school: Aaji and her grandson Aarav, 9, sit across a small table, each with a forearm on a Tandem lever. Aarav's tablet runs the kite game. A note reads: when he moves, she feels it."></a>
+          </figure>
+          <div class="split-text" data-reveal="stagger">
+            <p>The two levers are joined by a soft spring in software. When Aarav moves his, Aaji feels a gentle pull and follows.</p>
+            <p>It never helps more than her physio allows, and the game counts every movement, so nobody has to.</p>
+            <p>The kite game runs on any old tablet.</p>
+          </div>
+        </div>
+
+        <div class="demo" id="spring-demo" data-reveal="up">
+          <h4 class="demo-title">a soft spring, in software</h4>
+          <div class="demo-live">
+            <div class="demo-stage">
+              <svg class="demo-svg" viewBox="0 0 640 400" width="640" height="400" aria-hidden="true" focusable="false">
+                <path class="demo-wedge" d="M190 330 L190 140 A190 190 0 0 1 298.98 174.36 Z"/>
+                <path class="demo-wedge-edge" d="M190 330 L298.98 174.36"/>
+                <text class="demo-note" x="318" y="158">her range</text>
+                <path class="demo-string" id="string-aaji"/>
+                <path class="demo-string" id="string-aarav"/>
+                <g class="demo-kite" id="kite-aaji">
+                  <path class="demo-kite-tail" d="M190 100 q 9 9 2 17 t 3 17"/>
+                  <path class="demo-kite-body is-aaji" d="M190 54 L204 73 L190 100 L176 73 Z"/>
+                  <path class="demo-kite-spar" d="M190 54 V100 M176 73 H204"/>
+                </g>
+                <g class="demo-kite" id="kite-aarav">
+                  <path class="demo-kite-tail" d="M450 100 q 9 9 2 17 t 3 17"/>
+                  <path class="demo-kite-body is-aarav" d="M450 54 L464 73 L450 100 L436 73 Z"/>
+                  <path class="demo-kite-spar" d="M450 54 V100 M436 73 H464"/>
+                </g>
+                <path class="demo-spring" id="spring"/>
+                <g class="demo-lever" id="lever-aaji">
+                  <rect class="demo-lever-body is-aaji" x="173" y="160" width="34" height="187" rx="17"/>
+                  <rect class="demo-strap" x="171" y="226" width="38" height="12" rx="3"/>
+                  <circle class="demo-dome" cx="190" cy="180" r="11"/>
+                  <circle class="demo-pivot" cx="190" cy="330" r="8"/>
+                </g>
+                <g class="demo-lever is-aarav" id="lever-aarav">
+                  <rect class="demo-lever-body is-aarav" x="433" y="160" width="34" height="187" rx="17"/>
+                  <rect class="demo-strap" x="431" y="226" width="38" height="12" rx="3"/>
+                  <circle class="demo-dome" cx="450" cy="180" r="11"/>
+                  <circle class="demo-pivot" cx="450" cy="330" r="8"/>
+                </g>
+                <text class="demo-name is-aaji" x="190" y="388" text-anchor="middle">Aaji</text>
+                <text class="demo-name is-aarav" x="450" y="388" text-anchor="middle">Aarav</text>
+              </svg>
+            </div>
+            <div class="demo-controls">
+              <div class="demo-slider">
+                <label for="aarav-input">Aarav's lever</label>
+                <input type="range" id="aarav-input" min="0" max="50" step="1" value="20">
+              </div>
+              <fieldset class="seg">
+                <legend>Help limit, set by her physio</legend>
+                <div class="seg-options">
+                  <input type="radio" name="help" id="help-low" value="low"><label for="help-low">Low</label>
+                  <input type="radio" name="help" id="help-medium" value="medium" checked><label for="help-medium">Medium</label>
+                  <input type="radio" name="help" id="help-high" value="high"><label for="help-high">High</label>
+                </div>
+              </fieldset>
+              <p class="readouts"><span class="readout"><span class="readout-label">Aaji's lever: </span><span class="readout-value"><span id="aaji-angle">18</span>°</span></span> <span class="readout"><span class="readout-label">Movements counted: </span><span class="readout-value" id="move-count">0</span></span></p>
+            </div>
+          </div>
+          <figure class="demo-fallback">
+            <a class="zoom frame" href="assets/img/spring_diagram-1400.webp"><img src="assets/img/spring_diagram-1400.webp" srcset="assets/img/spring_diagram-700.webp 700w, assets/img/spring_diagram-1400.webp 1400w" sizes="(min-width: 900px) 640px, calc(100vw - 6rem)" width="1400" height="606" loading="lazy" decoding="async" alt="Diagram of two levers joined by a spring drawn between their tips. Aaji's lever is yellow, Aarav's is light blue. The heading reads: a soft spring, in software."></a>
+          </figure>
+          <p class="note demo-caption">Drag Aarav's lever. Aaji's follows, but only inside the range her physio set and only as hard as the help limit allows. This is a sketch of the idea, not the real control software.</p>
+        </div>
+      </div>
+
+      <div class="use-block" id="use-remote">
+        <div class="use-head" data-reveal="head">
+          <p class="label">use 2: from New York</p>
+          <h3>Rohan can't be at the table, so he sends a run.</h3>
+        </div>
+        <div class="pair">
+          <figure data-reveal="frame">
+            <a class="zoom frame" href="assets/img/scene_train-1600.webp"><img src="assets/img/scene_train-1600.webp" srcset="assets/img/scene_train-800.webp 800w, assets/img/scene_train-1600.webp 1600w" sizes="(min-width: 1296px) 560px, (min-width: 720px) 45vw, calc(100vw - 4.5rem)" width="1600" height="1435" loading="lazy" decoding="async" alt="Sketch at 8:10 am on the PATH train: Rohan traces a run on his phone and records a voice note."></a>
+          </figure>
+          <figure data-reveal="frame">
+            <a class="zoom frame" href="assets/img/scene_ghost-1600.webp"><img src="assets/img/scene_ghost-1600.webp" srcset="assets/img/scene_ghost-800.webp 800w, assets/img/scene_ghost-1600.webp 1600w" sizes="(min-width: 1296px) 560px, (min-width: 720px) 45vw, calc(100vw - 4.5rem)" width="1600" height="1365" loading="lazy" decoding="async" alt="Sketch at 6:40 pm in Dadar: Aaji's lever follows Rohan's recorded run. On the screen his kite is teal and hers is yellow, and his voice note says: Aai, all the way to Shivaji Park today!"></a>
+          </figure>
+        </div>
+        <div class="use-text" data-reveal="stagger">
+          <p>On his way to work he traces a route on his phone and records a voice note. He doesn't need a lever of his own.</p>
+          <p>In Dadar, the run reaches Aaji's lever through Nikhil's phone and guides her along his path while his kite flies next to hers.</p>
+          <p>Nothing happens live, so a bad connection doesn't matter. Someone who lives alone can use a single lever the same way, with runs sent from family phones.</p>
+          <p class="note">Aai means mother in Marathi, and Aaji means grandmother.</p>
+        </div>
+      </div>
+
+      <div class="use-block" id="use-physio">
+        <div class="use-head" data-reveal="head">
+          <p class="label">use 3: with her physio</p>
+          <h3>Dr. Kavita sets the limits. Tandem stays inside them.</h3>
+        </div>
+        <div class="trio">
+          <figure class="trio-main" data-reveal="frame">
+            <a class="zoom frame" href="assets/img/scene_kavita-1600.webp"><img src="assets/img/scene_kavita-1600.webp" srcset="assets/img/scene_kavita-800.webp 800w, assets/img/scene_kavita-1600.webp 1600w" sizes="(min-width: 1296px) 590px, (min-width: 900px) 46vw, calc(100vw - 4.5rem)" width="1600" height="1140" loading="lazy" decoding="async" alt="Sketch of day 1 at the physiotherapy OPD in Parel: Dr. Kavita moves Sunita's arm on the lever until it stops being comfortable, and sets the range."></a>
+          </figure>
+          <figure class="trio-inset" data-reveal="frame">
+            <a class="zoom frame" href="assets/img/range_inset-900.webp"><img src="assets/img/range_inset-900.webp" srcset="assets/img/range_inset-450.webp 450w, assets/img/range_inset-900.webp 900w" sizes="(min-width: 1296px) 260px, (min-width: 900px) 20vw, 58vw" width="900" height="900" loading="lazy" decoding="async" alt="Top view of one unit with the lever's allowed sweep shaded: a 35 degree range."></a>
+          </figure>
+          <figure class="trio-phone" data-reveal="frame">
+            <a class="zoom frame" href="assets/img/phone_summary-1000.webp"><img src="assets/img/phone_summary-1000.webp" srcset="assets/img/phone_summary-500.webp 500w, assets/img/phone_summary-1000.webp 1000w" sizes="(min-width: 1296px) 240px, (min-width: 900px) 19vw, 34vw" width="1000" height="1685" loading="lazy" decoding="async" alt="Example weekly note on a phone for Sunita K.: played 5 of 7 days, 1,240 arm movements against 860 last week, range used 0 to 33 degrees with a limit of 35, stop button pressed once on Tuesday, 3 runs from family. Received Friday, 9:02 am."></a>
+          </figure>
+        </div>
+        <div class="use-text" data-reveal="stagger">
+          <p>On day one she moves Sunita's arm to where it stops being comfortable and locks that range with her therapist key.</p>
+          <p>Every Friday she gets one short note, not another app to log into. If the bars stop, she calls.</p>
+          <p class="note">The note shows example numbers for my persona, not real data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal="head">
+        <p class="label">how it keeps people close</p>
+        <h2 id="people-title">Everyone gets a better job than asking "did you do your exercises?"</h2>
+      </div>
+      <figure class="wide" data-reveal="frame">
+        <div class="frame wide-frame">
+          <div class="wide-scroll">
+            <a class="zoom" href="assets/img/connection_map-2400.webp"><img src="assets/img/connection_map-1600.webp" srcset="assets/img/connection_map-800.webp 800w, assets/img/connection_map-1600.webp 1600w, assets/img/connection_map-2400.webp 2400w" sizes="(max-width: 719px) 760px, (min-width: 1296px) 1140px, calc(100vw - 4.5rem)" width="1600" height="678" loading="lazy" decoding="async" alt="Map of the people around Aaji. Aarav, 9, plays the kite game after school, every day. Rohan in Jersey City sends runs from the train, a few a week, and sees what she shares. Nikhil and Priya play a round on weekends. Dr. Kavita in Parel sets the range and reads one note a week, every Friday."></a>
+          </div>
+        </div>
+        <p class="swipe-hint" aria-hidden="true">swipe to see all of it<svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"/></svg></p>
+      </figure>
+      <div class="after-wide" data-reveal="stagger">
+        <p>Tandem works best with two people. It gives everyone around Aaji a small, specific part to play, and turns reminding into playing.</p>
+        <p>Aaji decides what her family can see.</p>
+      </div>
+
+      <div class="subhead" data-reveal="head">
+        <p class="label">a day, before and after</p>
+        <h3>Same family, same day. The practice moves into time they already share.</h3>
+      </div>
+      <figure class="wide" data-reveal="frame">
+        <div class="frame wide-frame">
+          <div class="wide-scroll">
+            <a class="zoom" href="assets/img/day_timeline-2400.webp"><img src="assets/img/day_timeline-1600.webp" srcset="assets/img/day_timeline-800.webp 800w, assets/img/day_timeline-1600.webp 1600w, assets/img/day_timeline-2400.webp 2400w" sizes="(max-width: 719px) 760px, (min-width: 1296px) 1140px, calc(100vw - 4.5rem)" width="1600" height="935" loading="lazy" decoding="async" alt="Two timelines of the same day. Before: exercises after tea are crossed out, then the 1 pm serial, then at 4:30 Aarav counts to ten and goes back to his tablet, and at 7:30 pm Rohan calls to ask did you do them, and she says yes. With Tandem: Rohan's run on her own for 5 minutes in the morning, a 15 minute kite game with Aarav at 4:30 with 150+ moves, and at 7:30 pm Rohan calls to say you beat my kite."></a>
+          </div>
+        </div>
+        <p class="swipe-hint" aria-hidden="true">swipe to see all of it<svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"/></svg></p>
+      </figure>
+      <p class="note after-wide" data-reveal="up">The 15 minutes and 150+ movements are design targets, not measured results.</p>
+    </div>
+  </section>
+
+  <section class="section is-soft" id="device" aria-labelledby="device-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal="head">
+        <p class="label">how it works</p>
+        <h2 id="device-title">A forearm rest that can push back, gently.</h2>
+      </div>
+      <figure class="wide" data-reveal="frame">
+        <div class="frame wide-frame is-grid">
+          <div class="wide-scroll">
+            <a class="zoom" href="assets/img/how_it_works-2400.webp"><img src="assets/img/how_it_works-1600.webp" srcset="assets/img/how_it_works-800.webp 800w, assets/img/how_it_works-1600.webp 1600w, assets/img/how_it_works-2400.webp 2400w" sizes="(max-width: 719px) 760px, (min-width: 1296px) 1140px, calc(100vw - 4.5rem)" width="1600" height="533" loading="lazy" decoding="async" alt="Annotated render of one Tandem unit clamped to a table edge. Labels: stop button on a cord, for her good hand. Orange clutch slips if anyone pulls hard. Therapist key dock. Clamps to the table edge. Strap and trough hold the forearm, no grip needed. Palm dome. Motor and cable drive inside, smooth enough to push by hand. One cable links the pair."></a>
+          </div>
+        </div>
+        <p class="swipe-hint" aria-hidden="true">swipe to see all of it<svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"/></svg></p>
+      </figure>
+      <p class="after-wide" data-reveal="up">The table carries the weight of her arm, so the motor only moves it side to side, inside the range her physio sets. Software caps the force, and the clutch is there if the software ever fails.</p>
+
+      <div class="loop">
+        <div class="loop-head" data-reveal="head">
+          <p class="label">the loop inside each lever</p>
+          <h3>It feels her arm, works out the help and moves with her.</h3>
+        </div>
+        <div class="loop-body">
+          <div class="loop-figure" data-reveal="loop">
+            <svg class="loop-svg" viewBox="0 0 320 320" width="320" height="320" aria-hidden="true" focusable="false">
+              <defs>
+                <marker id="loop-arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto">
+                  <path d="M2 1.5 L7.5 5 L2 8.5" fill="none" stroke="#6C7F86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </marker>
+              </defs>
+              <circle class="loop-track" cx="160" cy="160" r="112"/>
+              <path class="loop-arc" d="M194.6 53.5 A112 112 0 0 1 269.6 183.3" marker-end="url(#loop-arrow)"/>
+              <path class="loop-arc" d="M234.9 243.2 A112 112 0 0 1 85.1 243.2" marker-end="url(#loop-arrow)"/>
+              <path class="loop-arc" d="M50.4 183.3 A112 112 0 0 1 125.4 53.5" marker-end="url(#loop-arrow)"/>
+              <g class="loop-runner"><circle cx="160" cy="48" r="5.5"/></g>
+              <g class="loop-center">
+                <path class="loop-wedge" d="M152 200 L152 124 A76 76 0 0 1 195.6 137.7 Z"/>
+                <path class="loop-lever-edge" d="M152 200 L176 134"/>
+                <path class="loop-lever" d="M152 200 L176 134"/>
+                <circle class="loop-dome" cx="176" cy="134" r="5.5"/>
+                <circle class="loop-pivot" cx="152" cy="200" r="4.5"/>
+              </g>
+              <g class="loop-node" style="--n: 0"><circle cx="160" cy="48" r="30"/><use href="#icon-feel" x="145" y="33" width="30" height="30"/></g>
+              <g class="loop-node" style="--n: 1"><circle cx="257" cy="216" r="30"/><use href="#icon-spring" x="242" y="201" width="30" height="30"/></g>
+              <g class="loop-node" style="--n: 2"><circle cx="63" cy="216" r="30"/><use href="#icon-move" x="48" y="201" width="30" height="30"/></g>
+            </svg>
+          </div>
+          <div class="loop-text">
+            <p class="loop-intro" data-reveal="up">Each unit keeps checking where her arm is and adjusts its help as she moves, always inside the limits her physio set.</p>
+            <ol class="loop-steps" role="list" data-reveal="stagger">
+              <li><span class="step-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-feel"/></svg></span><div><h4>Feels her arm</h4><p>A magnetic encoder reads the lever's angle, and the motor current gives a rough measure of effort.</p></div></li>
+              <li><span class="step-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-spring"/></svg></span><div><h4>Works out the help</h4><p>The soft spring in software sets the pull. It never goes past the help limit or outside her range.</p></div></li>
+              <li><span class="step-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-move"/></svg></span><div><h4>Moves with her</h4><p>The motor and cable drive move the lever slowly and smoothly. The orange clutch slips if anyone pulls too hard.</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="cols">
+        <div class="panel">
+          <h3>What's inside</h3>
+          <ul class="plain" data-reveal="stagger">
+            <li>A brushless motor turns the lever through a capstan cable drive of about 8:1. The drive is backdrivable, so the lever stays easy to push by hand.</li>
+            <li>A magnetic encoder reads the lever's angle hundreds of times a second, and the motor current gives a rough measure of effort.</li>
+            <li>A padded forearm trough, a strap and a palm dome, so a weak hand doesn't have to grip.</li>
+            <li>A clamp for table edges 15 to 45 mm thick. The forearm sits about 79 mm above the table.</li>
+            <li>One cable links the two units.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Safety comes in layers</h3>
+          <ul class="plain" data-reveal="stagger">
+            <li>The table carries the arm, and the lever only moves side to side, so gravity never pulls the arm through the device.</li>
+            <li>The physio locks the range with a therapist key. Nobody else can change it.</li>
+            <li>Software caps the force.</li>
+            <li>An orange slip clutch lets go if anyone pulls too hard, even if the software fails.</li>
+            <li>A stop button on a cord sits by the good hand.</li>
+            <li>Motion stays slow and smooth, because muscles with spasticity resist fast stretches more.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spec">
+        <figure data-reveal="frame">
+          <a class="zoom frame" href="assets/img/unit_drawing-1600.webp"><img class="is-white" src="assets/img/unit_drawing-1600.webp" srcset="assets/img/unit_drawing-800.webp 800w, assets/img/unit_drawing-1600.webp 1600w" sizes="(min-width: 1296px) 650px, (min-width: 900px) 52vw, calc(100vw - 4.5rem)" width="1600" height="1135" loading="lazy" decoding="async" alt="Dimensioned concept drawing of one unit in top and side views, with notes on what's inside and the safety layers."></a>
+          <figcaption>the drawing</figcaption>
+        </figure>
+        <div class="spec-text">
+          <h3>The unit at a glance</h3>
+          <dl class="spec-list" data-reveal="stagger">
+            <div><dt>Clamps to</dt><dd>Table edges 15 to 45 mm thick</dd></div>
+            <div><dt>Forearm height</dt><dd>About 79 mm above the table</dd></div>
+            <div><dt>Movement</dt><dd>Side to side only, with the table carrying the arm</dd></div>
+            <div><dt>Range</dt><dd>Set by the physio and locked with a therapist key</dd></div>
+            <div><dt>Drive</dt><dd>Brushless motor and a capstan cable drive of about 8:1, easy to push by hand</dd></div>
+            <div><dt>Link</dt><dd>One cable between the two units</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <figure data-reveal="frame">
+          <a class="zoom frame" href="assets/img/pair_render-2400.webp"><img class="is-cream" src="assets/img/pair_render-1600.webp" srcset="assets/img/pair_render-800.webp 800w, assets/img/pair_render-1600.webp 1600w, assets/img/pair_render-2400.webp 2400w" sizes="(min-width: 1296px) 720px, (min-width: 720px) 58vw, calc(100vw - 4.5rem)" width="1600" height="767" loading="lazy" decoding="async" alt="Render of a pair: two units at opposite ends of a small dining table with one cable between them, and two chairs facing each other."></a>
+          <figcaption>the pair</figcaption>
+        </figure>
+        <figure data-reveal="frame">
+          <a class="zoom frame" href="assets/img/unit_render-1600.webp"><img class="is-cream" src="assets/img/unit_render-1600.webp" srcset="assets/img/unit_render-800.webp 800w, assets/img/unit_render-1600.webp 1600w" sizes="(min-width: 1296px) 445px, (min-width: 720px) 36vw, calc(100vw - 4.5rem)" width="1600" height="1244" loading="lazy" decoding="async" alt="Close-up render of one unit: clamp plate on the table edge, black motor housing with the orange clutch, a lever with a blue forearm trough, teal strap and palm dome, and a red stop button on a cord."></a>
+          <figcaption>one unit</figcaption>
+        </figure>
+      </div>
+
+      <p data-reveal="up">Prototype parts come to about $200 to $250 a pair: two brushless motors, cable drives, a microcontroller and a 3D-printed body.</p>
+
+      <h3 class="files-title">Files</h3>
+      <ul class="files" role="list" data-reveal="stagger">
+        <li><a href="assets/files/Tandem_storyboard.pdf"><span class="file-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-down"/></svg></span>Storyboard, 10 slides (PDF, 3.7 MB)</a></li>
+        <li><a href="assets/files/Tandem_unit_drawing.pdf"><span class="file-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-down"/></svg></span>Concept drawing of one unit (PDF, 40 KB)</a></li>
+        <li><a href="assets/files/Tandem_CAD.zip"><span class="file-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-down"/></svg></span>CAD files, STEP and STL (ZIP, 1.1 MB)</a></li>
+      </ul>
+      <p class="note">The CAD is a concept model made for the storyboard. It hasn't been checked for manufacture.</p>
+    </div>
+  </section>
+
+  <section class="section" id="cost" aria-labelledby="cost-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal="head">
+        <p class="label">who pays and how it spreads</p>
+        <h2 id="cost-title">Lend it in Mumbai. Rent it in New York.</h2>
+      </div>
+      <div class="cost-grid">
+        <div class="panel cost-col" data-reveal="up">
+          <h3>Mumbai</h3>
+          <p>Hospital physio departments lend a pair for six weeks, then it goes to the next family. CSR funds and trusts pay for the pool, so families pay nothing.</p>
+          <p class="highlight"><span class="mark" data-reveal="mark">At six weeks a loan, one pair can serve 6 to 8 families a year. That's roughly $15 to $20 of hardware per family in the first year.</span></p>
+          <p class="note">Larger Indian companies must spend at least 2% of their average net profit on CSR, and health care is an eligible area (<a href="#src-csr">Companies Act, 2013, Section 135</a>).</p>
+        </div>
+        <figure class="cost-fig" data-reveal="frame">
+          <a class="zoom frame" href="assets/img/lending_loop-1500.webp"><img src="assets/img/lending_loop-1500.webp" srcset="assets/img/lending_loop-750.webp 750w, assets/img/lending_loop-1500.webp 1500w" sizes="(min-width: 1296px) 380px, (min-width: 1100px) 30vw, (min-width: 620px) 520px, calc(100vw - 4.5rem)" width="1500" height="1125" loading="lazy" decoding="async" alt="Loop diagram: the physio fits it and sets the range, six weeks at home, wiped down, next family. In the middle: one pair, many families."></a>
+        </figure>
+        <div class="panel cost-col" data-reveal="up">
+          <h3>New York</h3>
+          <p>Outpatient clinics rent pairs for about $25 a month. Families who want to keep one can buy it for $299 to $349, under the <a href="#src-fitmi">$399 FitMi</a>.</p>
+          <p class="highlight"><span class="mark" data-reveal="mark">Living alone? One lever works by itself with runs sent from family phones, for about half the price.</span></p>
+        </div>
+      </div>
+
+      <div class="pay">
+        <div class="panel pay-panel">
+          <h3>What each person pays</h3>
+          <ul class="pay-list" role="list" data-reveal="stagger">
+            <li><span class="pay-who"><span class="pay-name">A family in Mumbai</span><span class="pay-how">Borrows a pair from the hospital physio department for six weeks. CSR funds and trusts pay for the pool.</span></span><span class="pay-price">Nothing</span></li>
+            <li><span class="pay-who"><span class="pay-name">An outpatient clinic in New York</span><span class="pay-how">Rents pairs.</span></span><span class="pay-price">About $25 a month</span></li>
+            <li><span class="pay-who"><span class="pay-name">A family in New York</span><span class="pay-how">Buys a pair to keep.</span></span><span class="pay-price">$299 to $349</span></li>
+            <li><span class="pay-who"><span class="pay-name">Someone living alone</span><span class="pay-how">Uses one lever, with runs sent from family phones.</span></span><span class="pay-price">About half the price of a pair</span></li>
+          </ul>
+        </div>
+        <div class="panel price-scale">
+          <h3>Where the price sits</h3>
+          <ul class="scale" role="list" data-reveal="stagger">
+            <li class="scale-row" style="--from: 22.5%; --to: 32.5%"><span class="scale-label">Cost to make, at volume</span><span class="scale-value">About $90 to $130 a pair</span><span class="scale-track" aria-hidden="true"><span class="scale-bar"></span></span></li>
+            <li class="scale-row is-price" style="--from: 74.75%; --to: 87.25%"><span class="scale-label">Tandem, to buy</span><span class="scale-value">$299 to $349 a pair</span><span class="scale-track" aria-hidden="true"><span class="scale-bar"></span></span></li>
+            <li class="scale-row is-mark" style="--from: 99.75%; --to: 99.75%"><span class="scale-label">FitMi</span><span class="scale-value">$399</span><span class="scale-track" aria-hidden="true"><span class="scale-bar"></span></span></li>
+          </ul>
+          <p class="note">Tandem's cost and price are my estimates. The FitMi price was checked in November 2026.</p>
+        </div>
+      </div>
+
+      <div class="cost-below" data-reveal="stagger">
+        <p>Cost to make: about $90 to $130 a pair at volume, before tooling. These are my estimates, and I'll test what people are willing to pay during the pilot.</p>
+        <p class="note">Regulation: powered exercise equipment is FDA <a href="#src-fda5380">Class I and 510(k) exempt</a>, but a device that measures and reports, or is sold for stroke rehab, may fall under <a href="#src-fda5360">Class II</a>. I'll confirm the pathway, and India's CDSCO rules, with a regulatory adviser.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section is-soft" id="progress" aria-labelledby="progress-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal="head">
+        <p class="label">where it stands</p>
+        <h2 id="progress-title">CAD done. Hardware next.</h2>
+      </div>
+      <div class="track" data-reveal="timeline">
+        <div class="track-group is-done">
+          <h3>Done</h3>
+          <ul role="list">
+            <li>The 10-slide storyboard and the persona behind it.</li>
+            <li>A parametric CAD model of one unit and of a pair on a table, with the clamp, housing, forearm trough, strap, palm dome, clutch and stop button.</li>
+            <li>A review of the research on practice dose and on <a href="#src-ganesh2014">partners linked by touch</a>, and of products like FitMi and clinic robots.</li>
+            <li>Conversations with 3 physios and 4 stroke families.</li>
+          </ul>
+        </div>
+        <div class="track-group is-next">
+          <h3>Next</h3>
+          <ul role="list">
+            <li>Move together with an elastic band between two people, to see whether families enjoy it.</li>
+            <li>A 3D-printed mockup.</li>
+            <li>A bench prototype in an NYU makerspace, tuned and fault-tested with a force gauge before anyone's arm goes near it.</li>
+            <li>Healthy pairs: classmates, family and friends play the kite game, so I can test feel, noise, setup time and whether 15 minutes really reaches 150 movements.</li>
+            <li>Physios in New York and Mumbai try it themselves and, once I have ethics approval, watch a few patients use it in the clinic.</li>
+            <li>A six-week home trial with families in Mumbai and New York.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note track-updated">Last updated <time datetime="2026-12-01">December 1, 2026</time>.</p>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-head" data-reveal="head">
+          <p class="label">get in touch</p>
+          <h2 id="contact-title">Help me test it.</h2>
+        </div>
+        <p class="contact-ask" data-reveal="up">I'm looking for physiotherapists and families living with stroke in Mumbai and New York who'd like to hear about the home trials, and for anyone who can help me build and test it.</p>
+        <p class="contact-link" data-reveal="up"><a class="email" href="mailto:sss10093@nyu.edu"><span>Email me at sss10093@nyu.edu</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"/></svg></a></p>
+        <p class="contact-status" data-reveal="up">Tandem isn't available yet. The home trials will start only after ethics approval.</p>
+      </div>
+      <div class="team" data-reveal="up">
+        <h3>Who I am</h3>
+        <p>Shreyas Sankpal, MS Cybersecurity student at NYU, from Mumbai.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sources-section" id="sources" aria-labelledby="sources-title">
+    <div class="wrap">
+      <h2 class="h2-small" id="sources-title">Sources</h2>
+      <ol class="sources">
+        <li id="src-lang2009">Lang CE, MacDonald JR, Reisman DS, et al. Observation of amounts of movement practice provided during stroke rehabilitation. Archives of Physical Medicine and Rehabilitation, 2009;90(10):1692-1698. <a href="https://doi.org/10.1016/j.apmr.2009.04.005">https://doi.org/10.1016/j.apmr.2009.04.005</a></li>
+        <li id="src-birkenmeier2010">Birkenmeier RL, Prager EM, Lang CE. Translating animal doses of task-specific training to people with chronic stroke in 1-hour therapy sessions: a proof-of-concept study. Neurorehabilitation and Neural Repair, 2010;24(7):620-635. <a href="https://doi.org/10.1177/1545968310361957">https://doi.org/10.1177/1545968310361957</a></li>
+        <li id="src-lang2016">Lang CE, Strube MJ, Bland MD, et al. Dose response of task-specific upper limb training in people at least 6 months poststroke: a phase II, single-blind, randomized, controlled trial. Annals of Neurology, 2016;80(3):342-354. <a href="https://doi.org/10.1002/ana.24734">https://doi.org/10.1002/ana.24734</a></li>
+        <li id="src-ganesh2014">Ganesh G, Takagi A, Osu R, Yoshioka T, Kawato M, Burdet E. Two is better than one: physical interactions improve motor performance in humans. Scientific Reports, 2014;4:3824. <a href="https://doi.org/10.1038/srep03824">https://doi.org/10.1038/srep03824</a></li>
+        <li id="src-beckers2020">Beckers N, van Asseldonk EHF, van der Kooij H. Haptic human-human interaction does not improve individual visuomotor adaptation. Scientific Reports, 2020;10:19902. <a href="https://doi.org/10.1038/s41598-020-76706-x">https://doi.org/10.1038/s41598-020-76706-x</a></li>
+        <li id="src-theradyad2024">TheraDyad: feasibility of an affordable robot for multi-user stroke rehabilitation. 2024 IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob), 1498-1503. <a href="https://doi.org/10.1109/BioRob60516.2024.10719912">https://doi.org/10.1109/BioRob60516.2024.10719912</a></li>
+        <li id="src-wso2025">Feigin VL, Brainin M, Norrving B, et al. World Stroke Organization: Global Stroke Fact Sheet 2025. International Journal of Stroke, 2025;20(2):132-144. <a href="https://doi.org/10.1177/17474930241308142">https://doi.org/10.1177/17474930241308142</a></li>
+        <li id="src-fda5380">US FDA, 21 CFR 890.5380, Powered exercise equipment. <a href="https://www.ecfr.gov/current/title-21/section-890.5380">https://www.ecfr.gov/current/title-21/section-890.5380</a></li>
+        <li id="src-fda5360">US FDA, 21 CFR 890.5360, Measuring exercise equipment. <a href="https://www.ecfr.gov/current/title-21/section-890.5360">https://www.ecfr.gov/current/title-21/section-890.5360</a></li>
+        <li id="src-fitmi">Flint Rehab, FitMi product page, price checked November 2026. <a href="https://www.flintrehab.com/product/fitmi/">https://www.flintrehab.com/product/fitmi/</a></li>
+        <li id="src-csr">Companies Act, 2013 (India), Section 135 and Schedule VII. National CSR Portal, Ministry of Corporate Affairs. <a href="https://www.csr.gov.in/">https://www.csr.gov.in/</a></li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <svg class="brand-mark footer-mark" aria-hidden="true" focusable="false"><use href="#mark"/></svg>
+    <div>
+      <p>Tandem is a student entry to the Stanford Center on Longevity Design Challenge 2026-27. This is not an official Stanford site.</p>
+      <p>A concept in development. Not a medical device.</p>
+      <p>Last updated <time datetime="2026-12-01">December 1, 2026</time>. Made in New York and Mumbai.</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox">
+  <button type="button" class="lightbox-close" autofocus>Close</button>
+</dialog>
+
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <filter id="cream-to-white" color-interpolation-filters="sRGB">
+    <feColorMatrix type="matrix" values="1.05 0 0 0 0  0 1.08 0 0 0  0 0 1.11 0 0  0 0 0 1 0"/>
+  </filter>
+  <symbol id="mark" viewBox="5 10 54 46">
+    <path d="M30.5 25 l3 -5 l3.5 9 l3.5 -9 l3 5" fill="none" stroke="#10242B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M21.2 22.1 L16.4 44.6 M49.2 22.1 L44.4 44.6" fill="none" stroke="#10242B" stroke-width="16.5" stroke-linecap="round"/>
+    <path d="M21.2 22.1 L16.4 44.6" fill="none" stroke="#E8A038" stroke-width="9.5" stroke-linecap="round"/>
+    <path d="M49.2 22.1 L44.4 44.6" fill="none" stroke="#9CC0C8" stroke-width="9.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="icon-down" viewBox="0 0 24 24">
+    <path d="M12 4 V15.5 M7 10.8 L12 15.8 L17 10.8 M5 20 H19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </symbol>
+  <symbol id="icon-arrow" viewBox="0 0 24 24">
+    <path d="M5 12 H18.5 M13 6.5 L18.5 12 L13 17.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </symbol>
+  <symbol id="icon-doc" viewBox="0 0 24 24">
+    <path d="M7 3.5 H14 L18.5 8 V19 A1.5 1.5 0 0 1 17 20.5 H7 A1.5 1.5 0 0 1 5.5 19 V5 A1.5 1.5 0 0 1 7 3.5 Z M14 3.5 V8 H18.5 M8.5 12.5 H15.5 M8.5 16 H13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </symbol>
+  <symbol id="icon-home" viewBox="0 0 24 24">
+    <path d="M4 11.2 L12 4.5 L20 11.2 M6.2 9.6 V19.5 H17.8 V9.6 M10 19.5 V14.5 H14 V19.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </symbol>
+  <symbol id="icon-train" viewBox="0 0 24 24">
+    <path d="M8 3.5 H16 A3 3 0 0 1 19 6.5 V14 A3 3 0 0 1 16 17 H8 A3 3 0 0 1 5 14 V6.5 A3 3 0 0 1 8 3.5 Z M5 10.5 H19 M9 13.8 H9.01 M15 13.8 H15.01 M8.5 17 L6.5 20.5 M15.5 17 L17.5 20.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </symbol>
+  <symbol id="icon-key" viewBox="0 0 24 24">
+    <path d="M8 8 A4 4 0 1 0 8 16 A4 4 0 1 0 8 8 Z M12 12 H20.5 M17 12 V15 M20 12 V14.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </symbol>
+  <symbol id="icon-feel" viewBox="0 0 24 24">
+    <path d="M5 17 A7 7 0 0 1 19 17 M12 17 L15.8 11.6 M7.4 12.4 L8.5 13.2 M12 10 V11.4 M16.6 12.4 L15.5 13.2 M12 17 H12.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </symbol>
+  <symbol id="icon-spring" viewBox="0 0 24 24">
+    <path d="M3 12 H5.5 L7.2 7.5 L10 16.5 L12.8 7.5 L15.6 16.5 L17.3 12 H21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </symbol>
+  <symbol id="icon-move" viewBox="0 0 24 24">
+    <path d="M5.5 10 A8 8 0 0 1 18.5 10 M18.5 6.8 L18.5 10 L15.4 9.1 M5.5 6.8 L5.5 10 L8.6 9.1 M12 20 V13.5 M12 20 H12.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </symbol>
+</svg>
+</body>
+</html>
